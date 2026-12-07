@@ -7,7 +7,7 @@ void binary_tree_preorder(const binary_tree_t *tree, void (*func)(int))
 	{
 		return;
 	}
-	else if (finc == NULL)
+	else if (func == NULL)
 	{
 		return;
 	}
